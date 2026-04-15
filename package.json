@@ -1,0 +1,21 @@
+{
+  "name": "xtrac-plugin-model-router",
+  "version": "4.0.0",
+  "description": "Routes complex prompts to Sonnet while keeping most interactions on Haiku. Conservative compound-pattern matching — no external API calls, <1ms overhead.",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anilsworld/xtrac-plugin-model-router.git"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "xtrac-model-router",
+  "name": "xTrac Model Router",
+  "version": "4.0.0",
+  "description": "Routes complex prompts to Sonnet while keeping most interactions on Haiku. Conservative compound-pattern matching — no external API calls, <1ms overhead.",
+  "upstreamReady": true,
+  "relocationNotes": "Zero fork-core imports. Uses only before_model_resolve hook + registerGatewayMethod (both upstream primitives). Ready to publish to ClawHub as a standalone plugin; requires only that the publisher run `pnpm -F xtrac-model-router build` and upload. No fork code touches it. Track 3 audit verified 2026-04-16.",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "sonnetModel": {
+        "type": "string",
+        "description": "Model ID for complex prompts (e.g. anthropic/claude-sonnet-4-6). Required for routing to activate."
+      },
+      "enabled": {
+        "type": "boolean",
+        "description": "Enable or disable routing (default: true)"
+      }
+    },
+    "additionalProperties": false
+  }
+}
